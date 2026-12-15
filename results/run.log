@@ -1,0 +1,305 @@
+Channels (82): ['C-1', 'C-2', 'D-14', 'D-15', 'D-16', 'F-4', 'F-5', 'F-7', 'F-8', 'M-1', 'M-2', 'M-3', 'M-4', 'M-5', 'M-6', 'M-7', 'P-10', 'P-11', 'P-14', 'P-15', 'S-2', 'T-12', 'T-13', 'T-4', 'T-5', 'T-8', 'T-9', 'A-1', 'A-2', 'A-3', 'A-4', 'A-5', 'A-6', 'A-7', 'A-8', 'A-9', 'B-1', 'D-1', 'D-11', 'D-12', 'D-13', 'D-2', 'D-3', 'D-4', 'D-5', 'D-6', 'D-7', 'D-8', 'D-9', 'E-1', 'E-10', 'E-11', 'E-12', 'E-13', 'E-2', 'E-3', 'E-4', 'E-5', 'E-6', 'E-7', 'E-8', 'E-9', 'F-1', 'F-2', 'F-3', 'G-1', 'G-2', 'G-3', 'G-4', 'G-6', 'G-7', 'P-1', 'P-2', 'P-2', 'P-3', 'P-4', 'P-7', 'R-1', 'S-1', 'T-1', 'T-2', 'T-3']
+  C-1 MSL  true=2 baseline P=0.000 R=0.000 (fp=1) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=15 58.13s
+  C-2 MSL  true=2 baseline P=0.077 R=1.000 (fp=24) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=5 5.84s
+ D-14 MSL  true=2 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=6 29.58s
+ D-15 MSL  true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 44.17s
+ D-16 MSL  true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=5 10.59s
+  F-4 MSL  true=1 baseline P=0.125 R=1.000 (fp=7) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 49.33s
+  F-5 MSL  true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=7 22.61s
+  F-7 MSL  true=3 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=0.333 (tp=1 fp=0) epochs=10 33.51s
+  F-8 MSL  true=1 baseline P=0.083 R=1.000 (fp=11) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 65.64s
+  M-1 MSL  true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 42.48s
+  M-2 MSL  true=1 baseline P=0.125 R=1.000 (fp=7) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 44.08s
+  M-3 MSL  true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 42.73s
+  M-4 MSL  true=1 baseline P=0.000 R=0.000 (fp=4) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 45.06s
+  M-5 MSL  true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 42.75s
+  M-6 MSL  true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=5 11.24s
+  M-7 MSL  true=1 baseline P=0.500 R=1.000 (fp=1) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=8 17.72s
+ P-10 MSL  true=1 baseline P=0.143 R=1.000 (fp=6) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=9 50.49s
+ P-11 MSL  true=2 baseline P=0.057 R=1.000 (fp=33) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=15 76.05s
+ P-14 MSL  true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=7 27.96s
+ P-15 MSL  true=1 baseline P=0.053 R=1.000 (fp=18) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=15 68.31s
+  S-2 MSL  true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=10 10.47s
+ T-12 MSL  true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 14.64s
+ T-13 MSL  true=2 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 19.62s
+  T-4 MSL  true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 41.79s
+  T-5 MSL  true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=6 17.44s
+  T-8 MSL  true=2 baseline P=0.095 R=1.000 (fp=19) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=13 9.39s
+  T-9 MSL  true=2 baseline P=0.400 R=1.000 (fp=3) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=5 1.86s
+  A-1 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=6 23.69s
+  A-2 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=6 22.74s
+  A-3 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 38.0s
+  A-4 SMAP true=1 baseline P=0.000 R=0.000 (fp=1) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=14 46.48s
+  A-5 SMAP true=1 baseline P=0.002 R=1.000 (fp=467) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=11 8.69s
+  A-6 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=5 5.55s
+  A-7 SMAP true=1 baseline P=0.000 R=0.000 (fp=3) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 55.52s
+  A-8 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=14 14.1s
+  A-9 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=14 18.74s
+  B-1 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=6 26.7s
+  D-1 SMAP true=1 baseline P=0.167 R=1.000 (fp=5) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=7 33.01s
+ D-11 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 44.2s
+ D-12 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=7 6.01s
+ D-13 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=8 19.03s
+  D-2 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=5 21.62s
+  D-3 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=9 36.89s
+  D-4 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 48.17s
+  D-5 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=6 25.09s
+  D-6 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=7 30.27s
+  D-7 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=8 33.47s
+  D-8 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=7 30.62s
+  D-9 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=8 33.74s
+  E-1 SMAP true=2 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=15 65.99s
+ E-10 SMAP true=2 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=13 56.61s
+ E-11 SMAP true=2 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=13 57.11s
+ E-12 SMAP true=2 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 63.95s
+ E-13 SMAP true=3 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=0.333 (tp=1 fp=0) epochs=15 63.77s
+  E-2 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 64.91s
+  E-3 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=7 27.26s
+  E-4 SMAP true=1 baseline P=0.000 R=0.000 (fp=1) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 64.16s
+  E-5 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 65.58s
+  E-6 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=12 51.88s
+  E-7 SMAP true=1 baseline P=0.143 R=1.000 (fp=6) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=10 48.46s
+  E-8 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 56.68s
+  E-9 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 42.07s
+  F-1 SMAP true=1 baseline P=0.006 R=1.000 (fp=159) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 56.22s
+  F-2 SMAP true=1 baseline P=0.020 R=1.000 (fp=50) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 58.38s
+  F-3 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 55.66s
+  G-1 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=5 24.79s
+  G-2 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=7 28.5s
+  G-3 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=15 56.51s
+  G-4 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=8 31.31s
+  G-6 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=10 45.26s
+  G-7 SMAP true=3 baseline P=0.081 R=1.000 (fp=34) | LSTM P=1.000 R=0.333 (tp=1 fp=0) epochs=15 57.81s
+  P-1 SMAP true=3 baseline P=0.051 R=0.667 (fp=37) | LSTM P=1.000 R=0.333 (tp=1 fp=0) epochs=13 56.38s
+  P-2 SMAP true=1 baseline P=0.009 R=1.000 (fp=106) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=8 37.72s
+  P-2 SMAP true=1 baseline P=0.008 R=1.000 (fp=124) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=8 35.92s
+  P-3 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=5 27.02s
+  P-4 SMAP true=3 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=0.667 (tp=2 fp=0) epochs=7 29.37s
+  P-7 SMAP true=1 baseline P=0.167 R=1.000 (fp=5) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 48.77s
+  R-1 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=5 21.56s
+  S-1 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 47.27s
+  T-1 SMAP true=2 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=15 64.13s
+  T-2 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=5 24.92s
+  T-3 SMAP true=2 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=15 66.99s
+{
+  "seed": 42,
+  "config": {
+    "window": 250,
+    "hidden_units": 80,
+    "lstm_layers": 2,
+    "dropout": 0.3,
+    "epochs_max": 15,
+    "train_stride": 2,
+    "batch_size": 32,
+    "patience": 4,
+    "lr": 0.001,
+    "ewma_span": 30,
+    "prune_p": 0.13,
+    "baseline_z": 3.0,
+    "subset_step": null,
+    "all_channels": true
+  },
+  "channels": [
+    "C-1",
+    "C-2",
+    "D-14",
+    "D-15",
+    "D-16",
+    "F-4",
+    "F-5",
+    "F-7",
+    "F-8",
+    "M-1",
+    "M-2",
+    "M-3",
+    "M-4",
+    "M-5",
+    "M-6",
+    "M-7",
+    "P-10",
+    "P-11",
+    "P-14",
+    "P-15",
+    "S-2",
+    "T-12",
+    "T-13",
+    "T-4",
+    "T-5",
+    "T-8",
+    "T-9",
+    "A-1",
+    "A-2",
+    "A-3",
+    "A-4",
+    "A-5",
+    "A-6",
+    "A-7",
+    "A-8",
+    "A-9",
+    "B-1",
+    "D-1",
+    "D-11",
+    "D-12",
+    "D-13",
+    "D-2",
+    "D-3",
+    "D-4",
+    "D-5",
+    "D-6",
+    "D-7",
+    "D-8",
+    "D-9",
+    "E-1",
+    "E-10",
+    "E-11",
+    "E-12",
+    "E-13",
+    "E-2",
+    "E-3",
+    "E-4",
+    "E-5",
+    "E-6",
+    "E-7",
+    "E-8",
+    "E-9",
+    "F-1",
+    "F-2",
+    "F-3",
+    "G-1",
+    "G-2",
+    "G-3",
+    "G-4",
+    "G-6",
+    "G-7",
+    "P-1",
+    "P-2",
+    "P-2",
+    "P-3",
+    "P-4",
+    "P-7",
+    "R-1",
+    "S-1",
+    "T-1",
+    "T-2",
+    "T-3"
+  ],
+  "n_channels": 82,
+  "n_true_anomalies_in_run": 105,
+  "baseline": {
+    "overall": {
+      "tp": 58,
+      "fp": 1132,
+      "fn": 47,
+      "n_true": 105,
+      "precision": 0.0487,
+      "recall": 0.5524,
+      "f0_5": 0.0596
+    },
+    "MSL": {
+      "tp": 22,
+      "fp": 134,
+      "fn": 14,
+      "n_true": 36,
+      "precision": 0.141,
+      "recall": 0.6111,
+      "f0_5": 0.1667
+    },
+    "SMAP": {
+      "tp": 36,
+      "fp": 998,
+      "fn": 33,
+      "n_true": 69,
+      "precision": 0.0348,
+      "recall": 0.5217,
+      "f0_5": 0.0428
+    }
+  },
+  "lstm": {
+    "overall": {
+      "tp": 55,
+      "fp": 17,
+      "fn": 50,
+      "n_true": 105,
+      "precision": 0.7639,
+      "recall": 0.5238,
+      "f0_5": 0.6997
+    },
+    "MSL": {
+      "tp": 17,
+      "fp": 7,
+      "fn": 19,
+      "n_true": 36,
+      "precision": 0.7083,
+      "recall": 0.4722,
+      "f0_5": 0.6439
+    },
+    "SMAP": {
+      "tp": 38,
+      "fp": 10,
+      "fn": 31,
+      "n_true": 69,
+      "precision": 0.7917,
+      "recall": 0.5507,
+      "f0_5": 0.728
+    }
+  },
+  "lstm_unpruned": {
+    "overall": {
+      "tp": 59,
+      "fp": 28,
+      "fn": 46,
+      "n_true": 105,
+      "precision": 0.6782,
+      "recall": 0.5619,
+      "f0_5": 0.6512
+    },
+    "MSL": {
+      "tp": 18,
+      "fp": 9,
+      "fn": 18,
+      "n_true": 36,
+      "precision": 0.6667,
+      "recall": 0.5,
+      "f0_5": 0.625
+    },
+    "SMAP": {
+      "tp": 41,
+      "fp": 19,
+      "fn": 28,
+      "n_true": 69,
+      "precision": 0.6833,
+      "recall": 0.5942,
+      "f0_5": 0.6634
+    }
+  },
+  "class_recall": {
+    "baseline": {
+      "contextual": {
+        "detected": 10,
+        "total": 43,
+        "recall": 0.2326
+      },
+      "point": {
+        "detected": 48,
+        "total": 62,
+        "recall": 0.7742
+      }
+    },
+    "lstm": {
+      "contextual": {
+        "detected": 15,
+        "total": 43,
+        "recall": 0.3488
+      },
+      "point": {
+        "detected": 40,
+        "total": 62,
+        "recall": 0.6452
+      }
+    }
+  },
+  "total_seconds": 3131.23,
+  "plot_channel": "P-4",
+  "plot_file": "results/plot_P-4.png"
+}
+Wrote /home/hatch/workspace/space-ml/spacecraft-anomaly-detection/results/metrics.csv, /home/hatch/workspace/space-ml/spacecraft-anomaly-detection/results/summary.json, /home/hatch/workspace/space-ml/spacecraft-anomaly-detection/results/plot_P-4.png

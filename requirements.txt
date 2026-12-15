@@ -1,0 +1,10 @@
+# Tested 2026-12-15 on Python 3.12.3, CPU only.
+# Install CPU-only PyTorch with:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.6
+torch>=2.2
+
+# Slides (slides/make_slides.py)
+python-pptx>=1.0

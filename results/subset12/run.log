@@ -1,0 +1,165 @@
+Channels (12): ['C-1', 'F-7', 'M-6', 'T-12', 'A-1', 'A-8', 'D-2', 'D-9', 'E-3', 'F-1', 'G-6', 'P-7']
+  C-1 MSL  true=2 baseline P=0.000 R=0.000 (fp=1) | LSTM P=1.000 R=0.500 (tp=1 fp=0) epochs=15 48.02s
+  F-7 MSL  true=3 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=0.333 (tp=1 fp=0) epochs=10 33.38s
+  M-6 MSL  true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=5 10.99s
+ T-12 MSL  true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 16.6s
+  A-1 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=6 24.68s
+  A-8 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=14 13.47s
+  D-2 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=0.000 R=0.000 (tp=0 fp=0) epochs=5 21.41s
+  D-9 SMAP true=1 baseline P=1.000 R=1.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=8 27.54s
+  E-3 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=7 27.89s
+  F-1 SMAP true=1 baseline P=0.006 R=1.000 (fp=159) | LSTM P=0.000 R=0.000 (tp=0 fp=1) epochs=15 54.22s
+  G-6 SMAP true=1 baseline P=0.000 R=0.000 (fp=0) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=10 37.18s
+  P-7 SMAP true=1 baseline P=0.167 R=1.000 (fp=5) | LSTM P=1.000 R=1.000 (tp=1 fp=0) epochs=11 39.81s
+{
+  "seed": 42,
+  "config": {
+    "window": 250,
+    "hidden_units": 80,
+    "lstm_layers": 2,
+    "dropout": 0.3,
+    "epochs_max": 15,
+    "train_stride": 2,
+    "batch_size": 32,
+    "patience": 4,
+    "lr": 0.001,
+    "ewma_span": 30,
+    "prune_p": 0.13,
+    "baseline_z": 3.0,
+    "subset_step": 7,
+    "all_channels": false
+  },
+  "channels": [
+    "C-1",
+    "F-7",
+    "M-6",
+    "T-12",
+    "A-1",
+    "A-8",
+    "D-2",
+    "D-9",
+    "E-3",
+    "F-1",
+    "G-6",
+    "P-7"
+  ],
+  "n_channels": 12,
+  "n_true_anomalies_in_run": 15,
+  "baseline": {
+    "overall": {
+      "tp": 6,
+      "fp": 165,
+      "fn": 9,
+      "n_true": 15,
+      "precision": 0.0351,
+      "recall": 0.4,
+      "f0_5": 0.0429
+    },
+    "MSL": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 6,
+      "n_true": 7,
+      "precision": 0.5,
+      "recall": 0.1429,
+      "f0_5": 0.3333
+    },
+    "SMAP": {
+      "tp": 5,
+      "fp": 164,
+      "fn": 3,
+      "n_true": 8,
+      "precision": 0.0296,
+      "recall": 0.625,
+      "f0_5": 0.0365
+    }
+  },
+  "lstm": {
+    "overall": {
+      "tp": 9,
+      "fp": 2,
+      "fn": 6,
+      "n_true": 15,
+      "precision": 0.8182,
+      "recall": 0.6,
+      "f0_5": 0.7627
+    },
+    "MSL": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "n_true": 7,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f0_5": 0.8696
+    },
+    "SMAP": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 3,
+      "n_true": 8,
+      "precision": 0.7143,
+      "recall": 0.625,
+      "f0_5": 0.6944
+    }
+  },
+  "lstm_unpruned": {
+    "overall": {
+      "tp": 10,
+      "fp": 2,
+      "fn": 5,
+      "n_true": 15,
+      "precision": 0.8333,
+      "recall": 0.6667,
+      "f0_5": 0.7937
+    },
+    "MSL": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2,
+      "n_true": 7,
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f0_5": 0.9259
+    },
+    "SMAP": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 3,
+      "n_true": 8,
+      "precision": 0.7143,
+      "recall": 0.625,
+      "f0_5": 0.6944
+    }
+  },
+  "class_recall": {
+    "baseline": {
+      "contextual": {
+        "detected": 1,
+        "total": 7,
+        "recall": 0.1429
+      },
+      "point": {
+        "detected": 5,
+        "total": 8,
+        "recall": 0.625
+      }
+    },
+    "lstm": {
+      "contextual": {
+        "detected": 3,
+        "total": 7,
+        "recall": 0.4286
+      },
+      "point": {
+        "detected": 6,
+        "total": 8,
+        "recall": 0.75
+      }
+    }
+  },
+  "total_seconds": 355.57,
+  "plot_channel": "C-1",
+  "plot_file": "results/plot_C-1.png"
+}
+Wrote /home/hatch/workspace/space-ml/spacecraft-anomaly-detection/results/metrics.csv, /home/hatch/workspace/space-ml/spacecraft-anomaly-detection/results/summary.json, /home/hatch/workspace/space-ml/spacecraft-anomaly-detection/results/plot_C-1.png

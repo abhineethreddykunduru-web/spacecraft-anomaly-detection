@@ -1,0 +1,151 @@
+{
+  "seed": 42,
+  "config": {
+    "window": 250,
+    "hidden_units": 80,
+    "lstm_layers": 2,
+    "dropout": 0.3,
+    "epochs_max": 15,
+    "train_stride": 2,
+    "batch_size": 32,
+    "patience": 4,
+    "lr": 0.001,
+    "ewma_span": 30,
+    "prune_p": 0.13,
+    "baseline_z": 3.0,
+    "subset_step": 7,
+    "all_channels": false
+  },
+  "channels": [
+    "C-1",
+    "F-7",
+    "M-6",
+    "T-12",
+    "A-1",
+    "A-8",
+    "D-2",
+    "D-9",
+    "E-3",
+    "F-1",
+    "G-6",
+    "P-7"
+  ],
+  "n_channels": 12,
+  "n_true_anomalies_in_run": 15,
+  "baseline": {
+    "overall": {
+      "tp": 6,
+      "fp": 165,
+      "fn": 9,
+      "n_true": 15,
+      "precision": 0.0351,
+      "recall": 0.4,
+      "f0_5": 0.0429
+    },
+    "MSL": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 6,
+      "n_true": 7,
+      "precision": 0.5,
+      "recall": 0.1429,
+      "f0_5": 0.3333
+    },
+    "SMAP": {
+      "tp": 5,
+      "fp": 164,
+      "fn": 3,
+      "n_true": 8,
+      "precision": 0.0296,
+      "recall": 0.625,
+      "f0_5": 0.0365
+    }
+  },
+  "lstm": {
+    "overall": {
+      "tp": 9,
+      "fp": 2,
+      "fn": 6,
+      "n_true": 15,
+      "precision": 0.8182,
+      "recall": 0.6,
+      "f0_5": 0.7627
+    },
+    "MSL": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 3,
+      "n_true": 7,
+      "precision": 1.0,
+      "recall": 0.5714,
+      "f0_5": 0.8696
+    },
+    "SMAP": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 3,
+      "n_true": 8,
+      "precision": 0.7143,
+      "recall": 0.625,
+      "f0_5": 0.6944
+    }
+  },
+  "lstm_unpruned": {
+    "overall": {
+      "tp": 10,
+      "fp": 2,
+      "fn": 5,
+      "n_true": 15,
+      "precision": 0.8333,
+      "recall": 0.6667,
+      "f0_5": 0.7937
+    },
+    "MSL": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 2,
+      "n_true": 7,
+      "precision": 1.0,
+      "recall": 0.7143,
+      "f0_5": 0.9259
+    },
+    "SMAP": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 3,
+      "n_true": 8,
+      "precision": 0.7143,
+      "recall": 0.625,
+      "f0_5": 0.6944
+    }
+  },
+  "class_recall": {
+    "baseline": {
+      "contextual": {
+        "detected": 1,
+        "total": 7,
+        "recall": 0.1429
+      },
+      "point": {
+        "detected": 5,
+        "total": 8,
+        "recall": 0.625
+      }
+    },
+    "lstm": {
+      "contextual": {
+        "detected": 3,
+        "total": 7,
+        "recall": 0.4286
+      },
+      "point": {
+        "detected": 6,
+        "total": 8,
+        "recall": 0.75
+      }
+    }
+  },
+  "total_seconds": 355.57,
+  "plot_channel": "C-1",
+  "plot_file": "results/plot_C-1.png"
+}
